@@ -1,0 +1,5 @@
+pytest==8.3.3
+playwright==1.49.0
+pytest-playwright==0.5.1
+requests==2.32.3
+pytest-html==4.1.1

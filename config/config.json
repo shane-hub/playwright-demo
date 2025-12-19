@@ -1,0 +1,9 @@
+{
+  "INTERCEPT_INCLUDE_HOSTS": "api.example.com,example.com",
+  "AUTH_LOGIN_URL": "",
+  "AUTH_USERNAME_SELECTOR": "",
+  "AUTH_PASSWORD_SELECTOR": "",
+  "AUTH_SUBMIT_SELECTOR": "",
+  "AUTH_USERNAME": "",
+  "AUTH_PASSWORD": ""
+}
